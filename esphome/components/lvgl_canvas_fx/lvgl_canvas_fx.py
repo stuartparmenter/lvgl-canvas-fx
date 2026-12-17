@@ -109,7 +109,7 @@ async def to_code(config):
             item[CONF_START_PAUSED]
         ))
 
-    add_idf_component(name="espressif/esp-dsp", ref="1.7.0")
+    add_idf_component(name="espressif/esp-dsp", ref="1.8.2")
 
     cg.add_build_flag("-DNDEBUG=1")
     cg.add_build_flag("-DCP_USE_DOUBLES=0")
